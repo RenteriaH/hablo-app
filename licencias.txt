@@ -4,6 +4,10 @@ Qwen2.5-0.5B-Instruct (Qwen Team, Alibaba Cloud). Apache License 2.0. Convertido
 SmolLM2-360M-Instruct (Hugging Face). Apache License 2.0. Convertido a GGUF Q4_K_M y dividido en partes.
   Texto de la licencia: https://www.apache.org/licenses/LICENSE-2.0
 Whisper base y tiny (OpenAI). MIT. Copyright (c) 2022 OpenAI. Exportados a ONNX por el proyecto sherpa-onnx (Apache License 2.0) y cuantizados a 8 bits.
+Supertonic 3 (Supertone Inc.), la voz natural. Licencia BigScience Open RAIL-M del 18 de agosto de 2022, con restricciones de uso. ARCHIVOS MODIFICADOS: el proyecto sherpa-onnx los cuantizó a 8 bits y Hablo les cambió el nombre y los dividió en partes.
+  Quien use o copie este modelo queda sujeto al párrafo 5 y al Anexo A de esa licencia: por ejemplo, no se permite para suplantar a otras personas, dañar, acosar, discriminar, dar consejo médico ni presentar el audio como si no lo hubiera hecho una máquina. El texto completo está al final y en licencia-voz.txt.
+  La voz del profesor es sintética: la genera una computadora.
+Código de ejemplo de Supertonic, del que se adaptó la preparación del texto. MIT. Copyright (c) 2025 Supertone Inc.
 ONNX Runtime (Microsoft). MIT. Copyright (c) Microsoft Corporation.
 llama.cpp y ggml. MIT. Copyright (c) 2023-2026 The ggml authors.
 wllama (Xuan Son Nguyen). MIT.
