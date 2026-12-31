@@ -1,0 +1,2434 @@
+{
+ "schemaVersion": 1,
+ "id": "ruta-provisional",
+ "title": "Ruta provisional",
+ "provisional": true,
+ "minutesPerDay": 10,
+ "levels": [
+  {
+   "cefr": "A0",
+   "title": "A0: primeras palabras",
+   "units": [
+    {
+     "id": "a0-primeras-palabras",
+     "title": "Primeras palabras",
+     "goalsEs": [
+      "Presentarte",
+      "Decir datos básicos"
+     ],
+     "skills": [
+      "speaking",
+      "vocabulary"
+     ],
+     "lessons": [
+      {
+       "id": "a0-me-presento",
+       "mode": "daily",
+       "title": "Me presento",
+       "objectiveEs": "Decir tu nombre, de dónde eres y dónde vives.",
+       "role": "a new neighbor",
+       "scenario": "You are meeting for the first time in front of the building.",
+       "opening": "Hi! I'm your new neighbor. What's your name?",
+       "questions": [
+        "Where are you from?",
+        "Where do you live?",
+        "Do you live in a house or an apartment?",
+        "Do you like your city?",
+        "Is your city big or small?",
+        "What languages do you speak?",
+        "What do you like about your street?"
+       ],
+       "phrases": [
+        {
+         "en": "My name is...",
+         "es": "Me llamo..."
+        },
+        {
+         "en": "I'm from Mexico.",
+         "es": "Soy de México."
+        },
+        {
+         "en": "I live in a small house.",
+         "es": "Vivo en una casa pequeña."
+        },
+        {
+         "en": "Nice to meet you.",
+         "es": "Mucho gusto."
+        },
+        {
+         "en": "I speak Spanish.",
+         "es": "Hablo español."
+        }
+       ],
+       "focusRules": [
+        "from-country",
+        "missing-it"
+       ]
+      },
+      {
+       "id": "a0-mi-familia",
+       "mode": "daily",
+       "title": "Mi familia",
+       "objectiveEs": "Hablar de quién es quién en tu familia y qué edad tiene.",
+       "role": "a friendly neighbor",
+       "scenario": "You are looking at family photos together.",
+       "opening": "This is my family. Tell me about your family. Do you have brothers or sisters?",
+       "questions": [
+        "How many people are there in your family?",
+        "How old are you?",
+        "Do you have children?",
+        "Who do you live with?",
+        "What is your mother like?",
+        "Who is the oldest person in your family?",
+        "What do you do with your family on Sundays?"
+       ],
+       "phrases": [
+        {
+         "en": "I have two brothers.",
+         "es": "Tengo dos hermanos."
+        },
+        {
+         "en": "She is forty years old.",
+         "es": "Ella tiene cuarenta años."
+        },
+        {
+         "en": "I'm married.",
+         "es": "Estoy casado."
+        },
+        {
+         "en": "I live with my parents.",
+         "es": "Vivo con mis papás."
+        },
+        {
+         "en": "He is my older brother.",
+         "es": "Es mi hermano mayor."
+        }
+       ],
+       "focusRules": [
+        "age-have",
+        "number-plural"
+       ]
+      },
+      {
+       "id": "a0-la-hora-y-los-dias",
+       "mode": "daily",
+       "title": "La hora y los días",
+       "objectiveEs": "Decir horas, días y cuándo haces algo.",
+       "role": "a receptionist at a gym",
+       "scenario": "You are helping a new member choose a class time.",
+       "opening": "Hello! Our classes start at six. What time do you wake up?",
+       "questions": [
+        "What time do you start work?",
+        "What time do you have lunch?",
+        "What day is today?",
+        "What days do you rest?",
+        "When is your birthday?",
+        "What time do you go to bed?",
+        "What do you do on Saturday mornings?"
+       ],
+       "phrases": [
+        {
+         "en": "I wake up at seven.",
+         "es": "Me despierto a las siete."
+        },
+        {
+         "en": "I work on Mondays.",
+         "es": "Trabajo los lunes."
+        },
+        {
+         "en": "It's three o'clock.",
+         "es": "Son las tres."
+        },
+        {
+         "en": "My birthday is in May.",
+         "es": "Mi cumpleaños es en mayo."
+        },
+        {
+         "en": "I'm free on Saturday.",
+         "es": "Estoy libre el sábado."
+        }
+       ],
+       "focusRules": [
+        "prep-day",
+        "prep-clock"
+       ]
+      },
+      {
+       "id": "a0-comida-y-bebida",
+       "mode": "daily",
+       "title": "Comida y bebida",
+       "objectiveEs": "Decir qué te gusta y qué no.",
+       "role": "a friend who is cooking dinner",
+       "scenario": "You are planning a simple dinner for tonight.",
+       "opening": "I'm cooking tonight. What food do you like?",
+       "questions": [
+        "Do you like coffee or tea?",
+        "What do you eat for breakfast?",
+        "What food don't you like?",
+        "Do you cook at home?",
+        "What do you drink with your lunch?",
+        "What is your favorite fruit?",
+        "What do you want for dessert?"
+       ],
+       "phrases": [
+        {
+         "en": "I like chicken.",
+         "es": "Me gusta el pollo."
+        },
+        {
+         "en": "I don't like fish.",
+         "es": "No me gusta el pescado."
+        },
+        {
+         "en": "I'm hungry.",
+         "es": "Tengo hambre."
+        },
+        {
+         "en": "Can I have some water?",
+         "es": "¿Me das agua?"
+        },
+        {
+         "en": "My favorite food is tacos.",
+         "es": "Mi comida favorita son los tacos."
+        }
+       ],
+       "focusRules": [
+        "like-bare",
+        "no-verb"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a0-en-la-calle",
+     "title": "En la calle",
+     "goalsEs": [
+      "Pedir cosas sencillas",
+      "Entender precios y direcciones"
+     ],
+     "skills": [
+      "speaking",
+      "listening"
+     ],
+     "lessons": [
+      {
+       "id": "a0-en-la-cafeteria",
+       "mode": "daily",
+       "title": "En la cafetería",
+       "objectiveEs": "Pedir algo de tomar y pagar.",
+       "role": "a barista in a small coffee shop",
+       "scenario": "A customer comes in to order a drink and something to eat.",
+       "opening": "Good morning! What would you like to drink?",
+       "questions": [
+        "Do you want it hot or cold?",
+        "Small or large?",
+        "Would you like something to eat?",
+        "Is it for here or to go?",
+        "Do you want sugar?",
+        "How would you like to pay?",
+        "What is your name for the order?"
+       ],
+       "phrases": [
+        {
+         "en": "I'd like a coffee, please.",
+         "es": "Quisiera un café, por favor."
+        },
+        {
+         "en": "To go, please.",
+         "es": "Para llevar, por favor."
+        },
+        {
+         "en": "How much is it?",
+         "es": "¿Cuánto es?"
+        },
+        {
+         "en": "Can I pay by card?",
+         "es": "¿Puedo pagar con tarjeta?"
+        },
+        {
+         "en": "Without sugar, please.",
+         "es": "Sin azúcar, por favor."
+        }
+       ],
+       "focusRules": [
+        "would-like-bare",
+        "a-an"
+       ]
+      },
+      {
+       "id": "a0-donde-esta",
+       "mode": "daily",
+       "title": "¿Dónde está?",
+       "objectiveEs": "Preguntar y dar direcciones simples.",
+       "role": "a tourist who is lost",
+       "scenario": "You are on a street near the main square and need directions.",
+       "opening": "Excuse me, where is the bank?",
+       "questions": [
+        "Is it far from here?",
+        "Is it on the left or on the right?",
+        "Can I walk there?",
+        "Is there a pharmacy near here?",
+        "What is next to the bank?",
+        "Where can I take a taxi?",
+        "What is a good place to eat near here?"
+       ],
+       "phrases": [
+        {
+         "en": "It's near the park.",
+         "es": "Está cerca del parque."
+        },
+        {
+         "en": "Turn left.",
+         "es": "Da vuelta a la izquierda."
+        },
+        {
+         "en": "Go straight for two blocks.",
+         "es": "Sigue derecho dos cuadras."
+        },
+        {
+         "en": "It's next to the school.",
+         "es": "Está junto a la escuela."
+        },
+        {
+         "en": "It's not far.",
+         "es": "No está lejos."
+        }
+       ],
+       "focusRules": [
+        "missing-it",
+        "near-of"
+       ]
+      },
+      {
+       "id": "a0-en-la-tienda",
+       "mode": "daily",
+       "title": "En la tienda",
+       "objectiveEs": "Preguntar precios, tallas y colores.",
+       "role": "a clerk in a clothing store",
+       "scenario": "A customer is looking for a shirt.",
+       "opening": "Hi! Can I help you find something? What are you looking for?",
+       "questions": [
+        "What color do you want?",
+        "What size are you?",
+        "Do you want to try it on?",
+        "Is this one okay?",
+        "Who is it for?",
+        "Do you want a bag?",
+        "What other clothes do you need?"
+       ],
+       "phrases": [
+        {
+         "en": "I'm looking for a blue shirt.",
+         "es": "Busco una camisa azul."
+        },
+        {
+         "en": "How much does it cost?",
+         "es": "¿Cuánto cuesta?"
+        },
+        {
+         "en": "Do you have a bigger size?",
+         "es": "¿Tiene una talla más grande?"
+        },
+        {
+         "en": "It's too expensive.",
+         "es": "Es demasiado caro."
+        },
+        {
+         "en": "I'll take it.",
+         "es": "Me lo llevo."
+        }
+       ],
+       "focusRules": [
+        "how-much-cost",
+        "noun-adjective"
+       ]
+      },
+      {
+       "id": "a0-buenos-dias-amor",
+       "mode": "couple",
+       "title": "Buenos días, amor",
+       "objectiveEs": "Frases cortas y cariñosas para empezar el día.",
+       "role": "the person's partner",
+       "scenario": "You are at home in the morning, before work.",
+       "opening": "Good morning! Did you sleep well?",
+       "questions": [
+        "Are you hungry?",
+        "Do you want coffee?",
+        "What time do you start today?",
+        "Are you tired?",
+        "What do you want for dinner?",
+        "Can you help me with breakfast?",
+        "What do you want to do tonight?"
+       ],
+       "phrases": [
+        {
+         "en": "I slept well.",
+         "es": "Dormí bien."
+        },
+        {
+         "en": "I love you.",
+         "es": "Te amo."
+        },
+        {
+         "en": "Have a nice day.",
+         "es": "Que tengas buen día."
+        },
+        {
+         "en": "See you tonight.",
+         "es": "Nos vemos en la noche."
+        },
+        {
+         "en": "I'm still sleepy.",
+         "es": "Todavía tengo sueño."
+        }
+       ],
+       "focusRules": [
+        "have-feeling",
+        "did-past-question"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cefr": "A1",
+   "title": "A1: lo básico para el día a día",
+   "units": [
+    {
+     "id": "a1-mi-dia",
+     "title": "Mi día",
+     "goalsEs": [
+      "Contar tu rutina",
+      "Hablar de otras personas"
+     ],
+     "skills": [
+      "speaking",
+      "grammar"
+     ],
+     "lessons": [
+      {
+       "id": "a1-mi-rutina",
+       "mode": "daily",
+       "title": "Mi rutina",
+       "objectiveEs": "Contar lo que haces en un día normal.",
+       "role": "a friendly neighbor",
+       "scenario": "You are talking about daily routines over coffee.",
+       "opening": "You look busy today! What do you usually do in the morning?",
+       "questions": [
+        "What time do you have breakfast?",
+        "How do you get to work?",
+        "What do you do after lunch?",
+        "What do you always do at night?",
+        "What do you never do on Sundays?",
+        "Which part of the day do you like most?",
+        "What would you like to change about your routine?"
+       ],
+       "phrases": [
+        {
+         "en": "I usually get up at six.",
+         "es": "Normalmente me levanto a las seis."
+        },
+        {
+         "en": "I take a shower.",
+         "es": "Me baño."
+        },
+        {
+         "en": "I go to work by bus.",
+         "es": "Voy al trabajo en camión."
+        },
+        {
+         "en": "After work, I rest.",
+         "es": "Después del trabajo descanso."
+        },
+        {
+         "en": "I always drink coffee.",
+         "es": "Siempre tomo café."
+        }
+       ],
+       "focusRules": [
+        "adverb-start",
+        "prep-clock"
+       ]
+      },
+      {
+       "id": "a1-una-persona-que-admiro",
+       "mode": "daily",
+       "title": "Una persona que admiro",
+       "objectiveEs": "Describir a alguien y lo que hace.",
+       "role": "a curious friend",
+       "scenario": "You are talking about important people in your lives.",
+       "opening": "Tell me about someone you admire. Who is it?",
+       "questions": [
+        "What does he or she do?",
+        "Where does this person live?",
+        "What does he or she like?",
+        "What is this person like?",
+        "How often do you talk?",
+        "What doesn't this person like?",
+        "What have you learned from this person?"
+       ],
+       "phrases": [
+        {
+         "en": "She works very hard.",
+         "es": "Ella trabaja muy duro."
+        },
+        {
+         "en": "He doesn't talk much.",
+         "es": "Él no habla mucho."
+        },
+        {
+         "en": "She helps everyone.",
+         "es": "Ella ayuda a todos."
+        },
+        {
+         "en": "He is patient and kind.",
+         "es": "Es paciente y amable."
+        },
+        {
+         "en": "She lives near me.",
+         "es": "Vive cerca de mí."
+        }
+       ],
+       "focusRules": [
+        "third-person-s",
+        "third-dont"
+       ]
+      },
+      {
+       "id": "a1-el-clima-y-los-planes",
+       "mode": "daily",
+       "title": "El clima y los planes",
+       "objectiveEs": "Hablar del clima y decidir qué hacer.",
+       "role": "a friend from another city",
+       "scenario": "You are on the phone making plans for the weekend.",
+       "opening": "It's raining here. What's the weather like in your city?",
+       "questions": [
+        "Do you like hot or cold weather?",
+        "What do you do when it rains?",
+        "What are you going to do this weekend?",
+        "Do you want to go out or stay home?",
+        "What clothes do you wear when it's cold?",
+        "What is the best month in your city?",
+        "What would you do on a perfect sunny day?"
+       ],
+       "phrases": [
+        {
+         "en": "It's very hot today.",
+         "es": "Hoy hace mucho calor."
+        },
+        {
+         "en": "It's going to rain.",
+         "es": "Va a llover."
+        },
+        {
+         "en": "I'm going to stay home.",
+         "es": "Me voy a quedar en casa."
+        },
+        {
+         "en": "Let's go to the park.",
+         "es": "Vamos al parque."
+        },
+        {
+         "en": "It depends on the weather.",
+         "es": "Depende del clima."
+        }
+       ],
+       "focusRules": [
+        "missing-it",
+        "going-to-missing"
+       ]
+      },
+      {
+       "id": "a1-mi-casa",
+       "mode": "daily",
+       "title": "Mi casa",
+       "objectiveEs": "Describir tu casa y lo que hay en ella.",
+       "role": "a friend who wants to visit",
+       "scenario": "You have never seen the person's home and you are curious.",
+       "opening": "I'd love to see your home someday. What is it like?",
+       "questions": [
+        "How many rooms are there?",
+        "What is there in your kitchen?",
+        "What is your favorite place in the house?",
+        "Who cleans the house?",
+        "Is there a park near your house?",
+        "What do you want to change in your home?",
+        "What was your childhood home like?"
+       ],
+       "phrases": [
+        {
+         "en": "There are two bedrooms.",
+         "es": "Hay dos recámaras."
+        },
+        {
+         "en": "There is a small garden.",
+         "es": "Hay un jardín pequeño."
+        },
+        {
+         "en": "The kitchen is big.",
+         "es": "La cocina es grande."
+        },
+        {
+         "en": "I share it with my family.",
+         "es": "La comparto con mi familia."
+        },
+        {
+         "en": "I want to paint the walls.",
+         "es": "Quiero pintar las paredes."
+        }
+       ],
+       "focusRules": [
+        "there-is-have",
+        "noun-adjective"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1-salir-y-resolver",
+     "title": "Salir y resolver",
+     "goalsEs": [
+      "Pedir ayuda",
+      "Comprar y comer fuera"
+     ],
+     "skills": [
+      "speaking",
+      "listening"
+     ],
+     "lessons": [
+      {
+       "id": "a1-en-el-restaurante",
+       "mode": "daily",
+       "title": "En el restaurante",
+       "objectiveEs": "Pedir, preguntar y resolver un detalle.",
+       "role": "a waiter in a small restaurant",
+       "scenario": "A customer sits down for dinner.",
+       "opening": "Good evening! Here is the menu. Are you ready to order?",
+       "questions": [
+        "What would you like to drink?",
+        "Would you like a salad or soup?",
+        "How is your food?",
+        "Do you need anything else?",
+        "Would you like dessert?",
+        "Do you want the check?",
+        "What do you usually order in a restaurant?"
+       ],
+       "phrases": [
+        {
+         "en": "I'm ready to order.",
+         "es": "Estoy listo para ordenar."
+        },
+        {
+         "en": "I'd like the soup, please.",
+         "es": "Quisiera la sopa, por favor."
+        },
+        {
+         "en": "What do you recommend?",
+         "es": "¿Qué me recomienda?"
+        },
+        {
+         "en": "This isn't what I ordered.",
+         "es": "Esto no es lo que pedí."
+        },
+        {
+         "en": "Can I have the check, please?",
+         "es": "¿Me trae la cuenta, por favor?"
+        }
+       ],
+       "focusRules": [
+        "would-like-bare",
+        "many-uncountable"
+       ]
+      },
+      {
+       "id": "a1-en-el-medico",
+       "mode": "daily",
+       "title": "En el médico",
+       "objectiveEs": "Explicar qué te duele y desde cuándo.",
+       "role": "a family doctor",
+       "scenario": "A patient comes to your office.",
+       "opening": "Good morning. Please sit down. How do you feel today?",
+       "questions": [
+        "What hurts?",
+        "When did it start?",
+        "Do you have a fever?",
+        "Are you taking any medicine?",
+        "Do you sleep well?",
+        "How much water do you drink?",
+        "What did you eat yesterday?"
+       ],
+       "phrases": [
+        {
+         "en": "I have a headache.",
+         "es": "Me duele la cabeza."
+        },
+        {
+         "en": "My back hurts.",
+         "es": "Me duele la espalda."
+        },
+        {
+         "en": "I feel tired.",
+         "es": "Me siento cansado."
+        },
+        {
+         "en": "It started two days ago.",
+         "es": "Empezó hace dos días."
+        },
+        {
+         "en": "I need some rest.",
+         "es": "Necesito descansar."
+        }
+       ],
+       "focusRules": [
+        "have-feeling",
+        "since-duration"
+       ]
+      },
+      {
+       "id": "a1-aeropuerto-y-hotel",
+       "mode": "daily",
+       "title": "Aeropuerto y hotel",
+       "objectiveEs": "Llegar, registrarte y pedir algo.",
+       "role": "a hotel receptionist",
+       "scenario": "A guest arrives at the hotel after a long flight.",
+       "opening": "Welcome! Do you have a reservation?",
+       "questions": [
+        "What is your last name?",
+        "How many nights are you staying?",
+        "How was your flight?",
+        "Would you like a room with one bed or two?",
+        "What time do you want breakfast?",
+        "Do you need help with your bags?",
+        "What do you want to visit in the city?"
+       ],
+       "phrases": [
+        {
+         "en": "I have a reservation.",
+         "es": "Tengo una reservación."
+        },
+        {
+         "en": "I arrived at the airport at ten.",
+         "es": "Llegué al aeropuerto a las diez."
+        },
+        {
+         "en": "I'm staying for three nights.",
+         "es": "Me quedo tres noches."
+        },
+        {
+         "en": "What time is breakfast?",
+         "es": "¿A qué hora es el desayuno?"
+        },
+        {
+         "en": "The Wi-Fi doesn't work.",
+         "es": "El wifi no funciona."
+        }
+       ],
+       "focusRules": [
+        "arrive-to",
+        "object-article"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1-mi-trabajo",
+     "title": "Mi trabajo",
+     "goalsEs": [
+      "Decir a qué te dedicas",
+      "Hablar de tareas simples"
+     ],
+     "skills": [
+      "speaking",
+      "vocabulary"
+     ],
+     "lessons": [
+      {
+       "id": "a1-a-que-me-dedico",
+       "mode": "work",
+       "title": "A qué me dedico",
+       "objectiveEs": "Explicar tu trabajo en frases cortas.",
+       "role": "a person at a professional event",
+       "scenario": "You are standing next to each other at the coffee table.",
+       "opening": "Hi! It's a big event. What do you do?",
+       "questions": [
+        "Where do you work?",
+        "Who do you work with?",
+        "What time do you start?",
+        "Do you work from home?",
+        "What do you like about your job?",
+        "What is difficult in your job?",
+        "How did you start in this job?"
+       ],
+       "phrases": [
+        {
+         "en": "I'm a web developer.",
+         "es": "Soy desarrollador web."
+        },
+        {
+         "en": "I work for a small company.",
+         "es": "Trabajo para una empresa pequeña."
+        },
+        {
+         "en": "I work from home.",
+         "es": "Trabajo desde casa."
+        },
+        {
+         "en": "I like working with people.",
+         "es": "Me gusta trabajar con gente."
+        },
+        {
+         "en": "I help stores sell online.",
+         "es": "Ayudo a tiendas a vender en línea."
+        }
+       ],
+       "focusRules": [
+        "job-article",
+        "third-person-s"
+       ]
+      },
+      {
+       "id": "a1-una-llamada-corta",
+       "mode": "work",
+       "title": "Una llamada corta",
+       "objectiveEs": "Contestar, pedir que repitan y tomar un recado.",
+       "role": "a person calling an office",
+       "scenario": "You need to talk to the manager, but the manager is busy.",
+       "opening": "Hello, can I speak to the manager, please?",
+       "questions": [
+        "When will the manager be back?",
+        "Can you take a message?",
+        "Can you repeat your name, please?",
+        "What is the best time to call?",
+        "Can you send me an email?",
+        "Do you have my phone number?",
+        "Who else can help me?"
+       ],
+       "phrases": [
+        {
+         "en": "One moment, please.",
+         "es": "Un momento, por favor."
+        },
+        {
+         "en": "Can you repeat that, please?",
+         "es": "¿Puede repetir, por favor?"
+        },
+        {
+         "en": "She's in a meeting.",
+         "es": "Está en una junta."
+        },
+        {
+         "en": "Can I take a message?",
+         "es": "¿Quiere dejar un recado?"
+        },
+        {
+         "en": "I'll tell her you called.",
+         "es": "Le digo que llamó."
+        }
+       ],
+       "focusRules": [
+        "say-me",
+        "explain-me"
+       ]
+      },
+      {
+       "id": "a1-mi-tienda-en-linea",
+       "mode": "work",
+       "title": "Mi tienda en línea",
+       "objectiveEs": "Describir una tienda y sus productos.",
+       "role": "a person who wants to open an online store",
+       "scenario": "You are asking someone with experience how a store works.",
+       "opening": "I want to open an online store. What do you sell?",
+       "questions": [
+        "Who are your customers?",
+        "How much does shipping cost?",
+        "How do people pay?",
+        "What is your best product?",
+        "How many orders do you get in a week?",
+        "What is the hardest part?",
+        "What do customers ask you most often?"
+       ],
+       "phrases": [
+        {
+         "en": "We sell kitchen products.",
+         "es": "Vendemos productos de cocina."
+        },
+        {
+         "en": "Shipping is free.",
+         "es": "El envío es gratis."
+        },
+        {
+         "en": "Customers pay by card.",
+         "es": "Los clientes pagan con tarjeta."
+        },
+        {
+         "en": "We get ten orders a day.",
+         "es": "Recibimos diez pedidos al día."
+        },
+        {
+         "en": "It's out of stock.",
+         "es": "Está agotado."
+        }
+       ],
+       "focusRules": [
+        "how-much-cost",
+        "plural-is"
+       ]
+      },
+      {
+       "id": "a1-precios-y-cantidades",
+       "mode": "business",
+       "title": "Precios y cantidades",
+       "objectiveEs": "Decir cuánto cuesta y cuánto tarda.",
+       "role": "a customer who wants to buy in large quantity",
+       "scenario": "You are calling a supplier to ask about a product.",
+       "opening": "Hello! I need two hundred boxes. How much does one box cost?",
+       "questions": [
+        "Do you give discounts?",
+        "When can you deliver them?",
+        "What sizes do you have?",
+        "Is tax included?",
+        "How can I pay?",
+        "Can I see a sample first?",
+        "What happens if a box arrives broken?"
+       ],
+       "phrases": [
+        {
+         "en": "It costs five dollars.",
+         "es": "Cuesta cinco dólares."
+        },
+        {
+         "en": "We can give you a discount.",
+         "es": "Le podemos dar un descuento."
+        },
+        {
+         "en": "Delivery takes three days.",
+         "es": "La entrega tarda tres días."
+        },
+        {
+         "en": "Tax is not included.",
+         "es": "El impuesto no está incluido."
+        },
+        {
+         "en": "I'll send you a quote.",
+         "es": "Le mando una cotización."
+        }
+       ],
+       "focusRules": [
+        "much-countable",
+        "how-much-cost"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1-con-mi-pareja",
+     "title": "Con mi pareja",
+     "goalsEs": [
+      "Hacer planes juntos",
+      "Hablar de gustos y del día"
+     ],
+     "skills": [
+      "speaking",
+      "listening"
+     ],
+     "lessons": [
+      {
+       "id": "a1-que-hacemos-hoy",
+       "mode": "couple",
+       "title": "¿Qué hacemos hoy?",
+       "objectiveEs": "Proponer un plan y ponerse de acuerdo.",
+       "role": "the person's partner",
+       "scenario": "It is Saturday morning and you want to do something together.",
+       "opening": "We are both free today! What do you want to do?",
+       "questions": [
+        "Do you want to go out or stay home?",
+        "Where should we eat?",
+        "What movie do you want to watch?",
+        "Should we invite our friends?",
+        "What time should we leave?",
+        "What do we need to buy?",
+        "What was our best day together this year?"
+       ],
+       "phrases": [
+        {
+         "en": "I want to go out.",
+         "es": "Quiero salir."
+        },
+        {
+         "en": "Let's cook together.",
+         "es": "Cocinemos juntos."
+        },
+        {
+         "en": "I agree.",
+         "es": "Estoy de acuerdo."
+        },
+        {
+         "en": "That's a good idea.",
+         "es": "Es buena idea."
+        },
+        {
+         "en": "I prefer to stay home.",
+         "es": "Prefiero quedarme en casa."
+        }
+       ],
+       "focusRules": [
+        "want-bare",
+        "be-agree"
+       ]
+      },
+      {
+       "id": "a1-como-te-fue",
+       "mode": "couple",
+       "title": "¿Cómo te fue?",
+       "objectiveEs": "Contar tu día y escuchar el del otro.",
+       "role": "the person's partner",
+       "scenario": "You just got home and are talking about the day.",
+       "opening": "Hi, love! You are home. How was your day?",
+       "questions": [
+        "What did you do today?",
+        "Who did you talk to?",
+        "What did you eat for lunch?",
+        "Was it a difficult day?",
+        "What made you laugh today?",
+        "Do you want to rest or go for a walk?",
+        "What can I do to help you?"
+       ],
+       "phrases": [
+        {
+         "en": "It was a long day.",
+         "es": "Fue un día largo."
+        },
+        {
+         "en": "I had a lot of work.",
+         "es": "Tuve mucho trabajo."
+        },
+        {
+         "en": "I missed you.",
+         "es": "Te extrañé."
+        },
+        {
+         "en": "I'm happy to be home.",
+         "es": "Me da gusto estar en casa."
+        },
+        {
+         "en": "Tell me about your day.",
+         "es": "Cuéntame de tu día."
+        }
+       ],
+       "focusRules": [
+        "past-marker",
+        "irregular-past"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1-oido-y-conversacion",
+     "title": "Oído y conversación",
+     "goalsEs": [
+      "Entender historias cortas",
+      "Platicar sin guion"
+     ],
+     "skills": [
+      "listening",
+      "speaking"
+     ],
+     "lessons": [
+      {
+       "id": "a1-platica-libre-tus-gustos",
+       "mode": "free",
+       "title": "Plática libre: tus gustos",
+       "objectiveEs": "Hablar de lo que te gusta sin tema fijo.",
+       "role": "a friendly person on a long bus ride",
+       "scenario": "You are sitting next to each other and want to talk.",
+       "opening": "This is a long ride! What do you like to do in your free time?",
+       "questions": [
+        "What music do you listen to?",
+        "Do you like sports?",
+        "What do you watch on TV?",
+        "What makes you happy?",
+        "Do you like to read?",
+        "Where do you want to travel?",
+        "What is something new you want to try?"
+       ],
+       "phrases": [
+        {
+         "en": "I like to listen to music.",
+         "es": "Me gusta escuchar música."
+        },
+        {
+         "en": "I like soccer very much.",
+         "es": "Me gusta mucho el futbol."
+        },
+        {
+         "en": "I don't watch much TV.",
+         "es": "No veo mucha tele."
+        },
+        {
+         "en": "I want to learn to cook.",
+         "es": "Quiero aprender a cocinar."
+        },
+        {
+         "en": "What about you?",
+         "es": "¿Y tú?"
+        }
+       ],
+       "focusRules": [
+        "like-bare",
+        "very-much-order"
+       ]
+      },
+      {
+       "id": "a1-de-compras-en-el-super",
+       "mode": "daily",
+       "title": "De compras en el súper",
+       "objectiveEs": "Preguntar por productos y cantidades.",
+       "role": "a supermarket employee",
+       "scenario": "A customer can't find some products.",
+       "opening": "Hi! You look lost. What do you need?",
+       "questions": [
+        "How many eggs do you need?",
+        "How much rice do you want?",
+        "What are you going to cook?",
+        "Do you need a bag?",
+        "Do you want fresh or frozen vegetables?",
+        "How often do you go shopping?",
+        "What do you always forget to buy?"
+       ],
+       "phrases": [
+        {
+         "en": "Where is the bread?",
+         "es": "¿Dónde está el pan?"
+        },
+        {
+         "en": "I need some milk.",
+         "es": "Necesito leche."
+        },
+        {
+         "en": "How much is this?",
+         "es": "¿Cuánto cuesta esto?"
+        },
+        {
+         "en": "I need a dozen eggs.",
+         "es": "Necesito una docena de huevos."
+        },
+        {
+         "en": "I'm just looking, thanks.",
+         "es": "Solo estoy viendo, gracias."
+        }
+       ],
+       "focusRules": [
+        "many-uncountable",
+        "uncountable-plural"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cefr": "A2",
+   "title": "A2: contar, comparar y resolver",
+   "units": [
+    {
+     "id": "a2-contar-lo-que-paso",
+     "title": "Contar lo que pasó",
+     "goalsEs": [
+      "Usar el pasado con soltura",
+      "Contar historias cortas"
+     ],
+     "skills": [
+      "speaking",
+      "grammar"
+     ],
+     "lessons": [
+      {
+       "id": "a2-el-fin-de-semana-pasado",
+       "mode": "daily",
+       "title": "El fin de semana pasado",
+       "objectiveEs": "Contar qué hiciste, dónde y con quién.",
+       "role": "a coworker at the coffee machine",
+       "scenario": "It is Monday morning and you are chatting before work.",
+       "opening": "Good morning! What did you do last weekend?",
+       "questions": [
+        "Where did you go?",
+        "Who did you go with?",
+        "What did you eat?",
+        "What was the best part?",
+        "What didn't you have time to do?",
+        "Did you get enough rest?",
+        "What would you do with one more free day?"
+       ],
+       "phrases": [
+        {
+         "en": "I went to the beach.",
+         "es": "Fui a la playa."
+        },
+        {
+         "en": "I stayed home and rested.",
+         "es": "Me quedé en casa y descansé."
+        },
+        {
+         "en": "We had dinner with friends.",
+         "es": "Cenamos con amigos."
+        },
+        {
+         "en": "I didn't have time to cook.",
+         "es": "No tuve tiempo de cocinar."
+        },
+        {
+         "en": "It was a lot of fun.",
+         "es": "Fue muy divertido."
+        }
+       ],
+       "focusRules": [
+        "past-marker",
+        "didnt-past"
+       ]
+      },
+      {
+       "id": "a2-cuando-era-nino",
+       "mode": "daily",
+       "title": "Cuando era niño",
+       "objectiveEs": "Hablar de tu infancia y de lo que hacías.",
+       "role": "an old friend you have not seen for years",
+       "scenario": "You are remembering childhood together.",
+       "opening": "I was thinking about the old days. What were you like as a child?",
+       "questions": [
+        "Where were you born?",
+        "What games did you use to play?",
+        "What was your favorite food?",
+        "Who was your best friend at school?",
+        "What did you want to be?",
+        "What rules did your parents have?",
+        "How has your life changed since then?"
+       ],
+       "phrases": [
+        {
+         "en": "I was born in a small town.",
+         "es": "Nací en un pueblo pequeño."
+        },
+        {
+         "en": "I used to play outside.",
+         "es": "Solía jugar afuera."
+        },
+        {
+         "en": "I was very shy.",
+         "es": "Era muy tímido."
+        },
+        {
+         "en": "My grandmother took care of us.",
+         "es": "Mi abuela nos cuidaba."
+        },
+        {
+         "en": "I wanted to be a pilot.",
+         "es": "Quería ser piloto."
+        }
+       ],
+       "focusRules": [
+        "past-childhood",
+        "use-to",
+        "was-born"
+       ]
+      },
+      {
+       "id": "a2-un-viaje-que-salio-mal",
+       "mode": "daily",
+       "title": "Un viaje que salió mal",
+       "objectiveEs": "Contar un problema y cómo terminó.",
+       "role": "a friend who loves travel stories",
+       "scenario": "You are sharing stories about trips that went wrong.",
+       "opening": "My last trip was a disaster. Has that ever happened to you?",
+       "questions": [
+        "Where were you going?",
+        "What went wrong?",
+        "Who was with you?",
+        "What did you do next?",
+        "Who helped you?",
+        "How did the trip end?",
+        "What would you do differently now?"
+       ],
+       "phrases": [
+        {
+         "en": "We missed the bus.",
+         "es": "Perdimos el camión."
+        },
+        {
+         "en": "They lost my suitcase.",
+         "es": "Perdieron mi maleta."
+        },
+        {
+         "en": "We had to wait for hours.",
+         "es": "Tuvimos que esperar horas."
+        },
+        {
+         "en": "In the end, it was funny.",
+         "es": "Al final fue chistoso."
+        },
+        {
+         "en": "I learned to plan better.",
+         "es": "Aprendí a planear mejor."
+        }
+       ],
+       "focusRules": [
+        "irregular-past",
+        "arrive-to",
+        "perfect-participle"
+       ]
+      },
+      {
+       "id": "a2-comparar-opciones",
+       "mode": "daily",
+       "title": "Comparar opciones",
+       "objectiveEs": "Comparar lugares, productos y decisiones.",
+       "role": "a friend who can't decide",
+       "scenario": "You are helping each other choose between two cities for a vacation.",
+       "opening": "I can't decide between the beach and the mountains. Which is better for you?",
+       "questions": [
+        "Which one is cheaper?",
+        "Which one is more relaxing?",
+        "Is the food better at the beach?",
+        "What is the most beautiful place you know?",
+        "Is it better to travel alone or with friends?",
+        "What is more important to you, price or comfort?",
+        "What is the best trip you have ever taken?"
+       ],
+       "phrases": [
+        {
+         "en": "The beach is hotter.",
+         "es": "En la playa hace más calor."
+        },
+        {
+         "en": "The mountains are quieter.",
+         "es": "La montaña es más tranquila."
+        },
+        {
+         "en": "It's cheaper than flying.",
+         "es": "Es más barato que volar."
+        },
+        {
+         "en": "It's the best option.",
+         "es": "Es la mejor opción."
+        },
+        {
+         "en": "Both have good points.",
+         "es": "Las dos tienen cosas buenas."
+        }
+       ],
+       "focusRules": [
+        "short-comparative",
+        "double-comparative",
+        "than-that"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2-trabajo-con-clientes",
+     "title": "Trabajo con clientes",
+     "goalsEs": [
+      "Explicar qué haces y en qué vas",
+      "Resolver dudas"
+     ],
+     "skills": [
+      "speaking",
+      "vocabulary"
+     ],
+     "lessons": [
+      {
+       "id": "a2-presentar-un-sitio-web",
+       "mode": "work",
+       "title": "Presentar un sitio web",
+       "objectiveEs": "Mostrar una página y explicar qué hace.",
+       "role": "a client who owns a small shop",
+       "scenario": "The person is showing you your new website for the first time.",
+       "opening": "I'm excited to see the new website! What did you change?",
+       "questions": [
+        "How can customers find a product?",
+        "Does it work well on phones?",
+        "Can I change the photos myself?",
+        "How long does the page take to load?",
+        "What do you need from me?",
+        "When can we launch it?",
+        "What would you improve next?"
+       ],
+       "phrases": [
+        {
+         "en": "I changed the home page.",
+         "es": "Cambié la página de inicio."
+        },
+        {
+         "en": "It works well on phones.",
+         "es": "Funciona bien en celulares."
+        },
+        {
+         "en": "You can edit the photos here.",
+         "es": "Aquí puedes editar las fotos."
+        },
+        {
+         "en": "I need the product photos.",
+         "es": "Necesito las fotos de los productos."
+        },
+        {
+         "en": "We can launch it on Friday.",
+         "es": "Podemos lanzarlo el viernes."
+        }
+       ],
+       "focusRules": [
+        "perfect-participle",
+        "explain-me"
+       ]
+      },
+      {
+       "id": "a2-avance-del-proyecto",
+       "mode": "work",
+       "title": "Avance del proyecto",
+       "objectiveEs": "Decir qué hiciste, qué sigue y qué te detiene.",
+       "role": "a project manager",
+       "scenario": "You are on a short weekly call about a project.",
+       "opening": "Hi! Let's do a quick update. What did you finish this week?",
+       "questions": [
+        "What are you working on now?",
+        "Do you have any problems?",
+        "What do you need from the team?",
+        "When will it be ready?",
+        "What is the next step?",
+        "Did the client answer your email?",
+        "What could make us finish faster?"
+       ],
+       "phrases": [
+        {
+         "en": "I finished the product page.",
+         "es": "Terminé la página de producto."
+        },
+        {
+         "en": "I'm waiting for the client.",
+         "es": "Estoy esperando al cliente."
+        },
+        {
+         "en": "I've been working on it since Monday.",
+         "es": "Llevo trabajando en eso desde el lunes."
+        },
+        {
+         "en": "It will be ready tomorrow.",
+         "es": "Estará listo mañana."
+        },
+        {
+         "en": "I need more time.",
+         "es": "Necesito más tiempo."
+        }
+       ],
+       "focusRules": [
+        "past-marker",
+        "since-present"
+       ]
+      },
+      {
+       "id": "a2-seo-explicado-facil",
+       "mode": "work",
+       "title": "SEO explicado fácil",
+       "objectiveEs": "Explicar por qué una página aparece o no en Google.",
+       "role": "a shop owner who knows nothing about SEO",
+       "scenario": "You want more visitors but you don't understand how search works.",
+       "opening": "My shop is not on the first page of Google. Why?",
+       "questions": [
+        "What is a keyword?",
+        "How long does it take to see results?",
+        "Do I need to write a blog?",
+        "Why is my page slow?",
+        "What should I fix first?",
+        "How do you know if it is working?",
+        "Is it better to pay for ads?"
+       ],
+       "phrases": [
+        {
+         "en": "People search for these words.",
+         "es": "La gente busca estas palabras."
+        },
+        {
+         "en": "Your page loads slowly.",
+         "es": "Tu página carga lento."
+        },
+        {
+         "en": "It takes a few months.",
+         "es": "Tarda unos meses."
+        },
+        {
+         "en": "We need better titles.",
+         "es": "Necesitamos mejores títulos."
+        },
+        {
+         "en": "I measure visits and sales.",
+         "es": "Mido visitas y ventas."
+        }
+       ],
+       "focusRules": [
+        "people-is",
+        "explain-me",
+        "for-infinitive"
+       ]
+      },
+      {
+       "id": "a2-automatizar-una-tarea",
+       "mode": "work",
+       "title": "Automatizar una tarea",
+       "objectiveEs": "Explicar un proceso paso por paso.",
+       "role": "an office manager who copies data by hand",
+       "scenario": "You spend two hours a day copying orders and want a better way.",
+       "opening": "I copy every order by hand. Can you help me save time?",
+       "questions": [
+        "Where do the orders come from?",
+        "What would the program do?",
+        "How much time can I save?",
+        "What happens if there is an error?",
+        "Is it difficult to use?",
+        "How long will it take to build?",
+        "What other tasks can we automate?"
+       ],
+       "phrases": [
+        {
+         "en": "The program copies the orders.",
+         "es": "El programa copia los pedidos."
+        },
+        {
+         "en": "You don't have to do it by hand.",
+         "es": "No tienes que hacerlo a mano."
+        },
+        {
+         "en": "It sends you a message.",
+         "es": "Te manda un mensaje."
+        },
+        {
+         "en": "First, it reads the file.",
+         "es": "Primero lee el archivo."
+        },
+        {
+         "en": "It saves two hours a day.",
+         "es": "Ahorra dos horas al día."
+        }
+       ],
+       "focusRules": [
+        "modal-to",
+        "let-to"
+       ]
+      },
+      {
+       "id": "a2-un-cliente-molesto",
+       "mode": "work",
+       "title": "Un cliente molesto",
+       "objectiveEs": "Disculparte, preguntar y ofrecer una solución.",
+       "role": "an unhappy customer",
+       "scenario": "Your order arrived late and one product is broken.",
+       "opening": "Hello. My order arrived late, and one glass is broken. What can you do?",
+       "questions": [
+        "Why was it late?",
+        "Can you send me a new one?",
+        "How long will it take?",
+        "Do I have to pay for shipping?",
+        "Can I get a refund?",
+        "Who can I talk to if it happens again?",
+        "How will you avoid this in the future?"
+       ],
+       "phrases": [
+        {
+         "en": "I'm very sorry about that.",
+         "es": "Lamento mucho lo ocurrido."
+        },
+        {
+         "en": "Can you send me a photo?",
+         "es": "¿Me puede mandar una foto?"
+        },
+        {
+         "en": "I'll send you a new one today.",
+         "es": "Le mando uno nuevo hoy."
+        },
+        {
+         "en": "You don't have to pay.",
+         "es": "No tiene que pagar."
+        },
+        {
+         "en": "Thank you for your patience.",
+         "es": "Gracias por su paciencia."
+        }
+       ],
+       "focusRules": [
+        "say-me",
+        "didnt-past"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2-entrevistas-lo-basico",
+     "title": "Entrevistas: lo básico",
+     "goalsEs": [
+      "Hablar de ti y de tu experiencia",
+      "Contestar con calma"
+     ],
+     "skills": [
+      "speaking",
+      "grammar"
+     ],
+     "lessons": [
+      {
+       "id": "a2-hablame-de-ti",
+       "mode": "interview",
+       "title": "Háblame de ti",
+       "objectiveEs": "Presentarte en un minuto.",
+       "role": "a friendly job interviewer",
+       "scenario": "You are interviewing a candidate for a web position.",
+       "opening": "Thanks for coming today. Can you tell me about yourself?",
+       "questions": [
+        "What do you do now?",
+        "How long have you worked there?",
+        "What did you study?",
+        "What do you like about your work?",
+        "What are you good at?",
+        "Why are you looking for a new job?",
+        "What makes you different from other candidates?"
+       ],
+       "phrases": [
+        {
+         "en": "I've worked in sales for five years.",
+         "es": "He trabajado en ventas cinco años."
+        },
+        {
+         "en": "I'm good at solving problems.",
+         "es": "Soy bueno para resolver problemas."
+        },
+        {
+         "en": "I'm a fast learner.",
+         "es": "Aprendo rápido."
+        },
+        {
+         "en": "I'm looking for a new challenge.",
+         "es": "Busco un nuevo reto."
+        },
+        {
+         "en": "I enjoy working in a team.",
+         "es": "Disfruto trabajar en equipo."
+        }
+       ],
+       "focusRules": [
+        "since-present",
+        "job-article"
+       ]
+      },
+      {
+       "id": "a2-fortalezas-y-debilidades",
+       "mode": "interview",
+       "title": "Fortalezas y debilidades",
+       "objectiveEs": "Contestar con un ejemplo real.",
+       "role": "a job interviewer",
+       "scenario": "This is the second part of the interview.",
+       "opening": "Let's continue. What is your greatest strength?",
+       "questions": [
+        "Can you give me an example?",
+        "What is one of your weaknesses?",
+        "What are you doing to improve?",
+        "How do you work under pressure?",
+        "What do your coworkers say about you?",
+        "What kind of tasks do you avoid?",
+        "When did you last make a mistake at work?"
+       ],
+       "phrases": [
+        {
+         "en": "I'm organized.",
+         "es": "Soy organizado."
+        },
+        {
+         "en": "Sometimes I take on too much work.",
+         "es": "A veces acepto demasiado trabajo."
+        },
+        {
+         "en": "I'm working on it.",
+         "es": "Estoy trabajando en ello."
+        },
+        {
+         "en": "I make a list every morning.",
+         "es": "Hago una lista cada mañana."
+        },
+        {
+         "en": "I stay calm under pressure.",
+         "es": "Mantengo la calma bajo presión."
+        }
+       ],
+       "focusRules": [
+        "gerund-verbs",
+        "modal-conjugated"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2-en-pareja",
+     "title": "En pareja",
+     "goalsEs": [
+      "Hablar de sentimientos y acuerdos"
+     ],
+     "skills": [
+      "speaking",
+      "listening"
+     ],
+     "lessons": [
+      {
+       "id": "a2-repartir-tareas-en-casa",
+       "mode": "couple",
+       "title": "Repartir tareas en casa",
+       "objectiveEs": "Pedir, proponer y llegar a un acuerdo.",
+       "role": "the person's partner",
+       "scenario": "The house is a mess and you want to share the housework in a fair way.",
+       "opening": "The kitchen is a mess again. Can we talk about the housework?",
+       "questions": [
+        "Which tasks do you prefer?",
+        "Who should wash the dishes?",
+        "When can we clean together?",
+        "What do you want me to do?",
+        "Is this fair for you?",
+        "What bothers you most?",
+        "How did your family share the housework?"
+       ],
+       "phrases": [
+        {
+         "en": "I can wash the dishes.",
+         "es": "Yo puedo lavar los trastes."
+        },
+        {
+         "en": "I want you to help me.",
+         "es": "Quiero que me ayudes."
+        },
+        {
+         "en": "Let's take turns.",
+         "es": "Turnémonos."
+        },
+        {
+         "en": "I'll do the laundry.",
+         "es": "Yo lavo la ropa."
+        },
+        {
+         "en": "That sounds fair.",
+         "es": "Me parece justo."
+        }
+       ],
+       "focusRules": [
+        "want-that",
+        "make-homework"
+       ]
+      },
+      {
+       "id": "a2-pedir-perdon",
+       "mode": "couple",
+       "title": "Pedir perdón",
+       "objectiveEs": "Explicar qué pasó y cómo te sentiste.",
+       "role": "the person's partner",
+       "scenario": "You had a small argument last night and want to talk calmly.",
+       "opening": "I didn't like how we talked last night. How did you feel?",
+       "questions": [
+        "Why were you upset?",
+        "What did you want to tell me?",
+        "What can I do better?",
+        "How do you feel now?",
+        "Can we agree on something?",
+        "What helps you calm down?",
+        "What should we do next time?"
+       ],
+       "phrases": [
+        {
+         "en": "I'm sorry I got angry.",
+         "es": "Perdón por enojarme."
+        },
+        {
+         "en": "I felt ignored.",
+         "es": "Me sentí ignorado."
+        },
+        {
+         "en": "I didn't want to hurt you.",
+         "es": "No quería lastimarte."
+        },
+        {
+         "en": "You're right about that.",
+         "es": "Tienes razón en eso."
+        },
+        {
+         "en": "Let's talk before we get angry.",
+         "es": "Hablemos antes de enojarnos."
+        }
+       ],
+       "focusRules": [
+        "didnt-past",
+        "be-agree"
+       ]
+      },
+      {
+       "id": "a2-negociar-con-un-proveedor",
+       "mode": "business",
+       "title": "Negociar con un proveedor",
+       "objectiveEs": "Pedir mejores condiciones con cortesía.",
+       "role": "a supplier of packaging",
+       "scenario": "A shop owner wants a better price and faster delivery.",
+       "opening": "Thanks for calling. You want to talk about our prices, right?",
+       "questions": [
+        "How many boxes do you need?",
+        "How often do you order?",
+        "Is price or speed more important to you?",
+        "Can you pay in advance?",
+        "What price do you have in mind?",
+        "What does another supplier offer you?",
+        "What would make you sign a contract today?"
+       ],
+       "phrases": [
+        {
+         "en": "Can you give us a better price?",
+         "es": "¿Nos puede dar un mejor precio?"
+        },
+        {
+         "en": "It depends on the quantity.",
+         "es": "Depende de la cantidad."
+        },
+        {
+         "en": "We order every month.",
+         "es": "Pedimos cada mes."
+        },
+        {
+         "en": "We need faster delivery.",
+         "es": "Necesitamos una entrega más rápida."
+        },
+        {
+         "en": "I need to think about it.",
+         "es": "Necesito pensarlo."
+        }
+       ],
+       "focusRules": [
+        "short-comparative",
+        "depend-of"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cefr": "B1",
+   "title": "B1: trabajar y opinar en inglés",
+   "units": [
+    {
+     "id": "b1-clientes-y-proyectos",
+     "title": "Clientes y proyectos",
+     "goalsEs": [
+      "Conducir una reunión",
+      "Manejar cambios y expectativas"
+     ],
+     "skills": [
+      "speaking",
+      "vocabulary"
+     ],
+     "lessons": [
+      {
+       "id": "b1-primera-llamada-con-un-cliente",
+       "mode": "work",
+       "title": "Primera llamada con un cliente",
+       "objectiveEs": "Entender qué necesita y proponer un siguiente paso.",
+       "role": "a potential client with a small brand",
+       "scenario": "You sell natural soap and want an online store, but you have a small budget.",
+       "opening": "Hi, thanks for your time. I'm thinking about an online store, but I'm not sure where to start. What do you suggest?",
+       "questions": [
+        "How much would it cost?",
+        "What do I need to have ready?",
+        "How long would it take?",
+        "Have you worked with brands like mine?",
+        "What would you do first with a small budget?",
+        "What are the risks?",
+        "How would we know that it is working?"
+       ],
+       "phrases": [
+        {
+         "en": "What problem do you want to solve?",
+         "es": "¿Qué problema quieres resolver?"
+        },
+        {
+         "en": "I'd suggest starting small.",
+         "es": "Sugeriría empezar con algo pequeño."
+        },
+        {
+         "en": "I'll send you a proposal by Friday.",
+         "es": "Te mando una propuesta a más tardar el viernes."
+        },
+        {
+         "en": "That depends on the number of products.",
+         "es": "Depende del número de productos."
+        },
+        {
+         "en": "Let me explain the process.",
+         "es": "Déjame explicarte el proceso."
+        }
+       ],
+       "focusRules": [
+        "question-do-missing",
+        "want-that"
+       ]
+      },
+      {
+       "id": "b1-cambios-de-ultimo-minuto",
+       "mode": "work",
+       "title": "Cambios de último minuto",
+       "objectiveEs": "Decir que no sin cerrar la puerta.",
+       "role": "a client who keeps asking for changes",
+       "scenario": "The launch is tomorrow and you want three new sections.",
+       "opening": "I know we launch tomorrow, but I need three new sections. Can you add them tonight?",
+       "questions": [
+        "Why isn't it possible?",
+        "What can you finish by tomorrow?",
+        "How much would the extra work cost?",
+        "Can we launch without them?",
+        "When could you add them?",
+        "How can we avoid this next time?",
+        "What would you do in my position?"
+       ],
+       "phrases": [
+        {
+         "en": "I understand, but we don't have enough time.",
+         "es": "Entiendo, pero no tenemos tiempo suficiente."
+        },
+        {
+         "en": "We could add them next week.",
+         "es": "Podríamos agregarlas la próxima semana."
+        },
+        {
+         "en": "That wasn't part of the original plan.",
+         "es": "Eso no era parte del plan original."
+        },
+        {
+         "en": "If we rush, we'll make mistakes.",
+         "es": "Si nos apuramos, vamos a cometer errores."
+        },
+        {
+         "en": "Let's agree on the priorities.",
+         "es": "Acordemos las prioridades."
+        }
+       ],
+       "focusRules": [
+        "do-mistake",
+        "if-will"
+       ]
+      },
+      {
+       "id": "b1-explicar-un-problema-tecnico",
+       "mode": "work",
+       "title": "Explicar un problema técnico",
+       "objectiveEs": "Contar qué falló, por qué y qué harás.",
+       "role": "a store owner whose website stopped working",
+       "scenario": "Your website was down for three hours and you lost sales.",
+       "opening": "The website was down all morning! What happened?",
+       "questions": [
+        "Why did it happen?",
+        "How many orders did we lose?",
+        "What have you done to fix it?",
+        "Could it happen again?",
+        "How will I know if it fails?",
+        "What should we tell our customers?",
+        "What would you change to make the site safer?"
+       ],
+       "phrases": [
+        {
+         "en": "The server ran out of space.",
+         "es": "El servidor se quedó sin espacio."
+        },
+        {
+         "en": "I've already fixed it.",
+         "es": "Ya lo arreglé."
+        },
+        {
+         "en": "We lost about ten orders.",
+         "es": "Perdimos unos diez pedidos."
+        },
+        {
+         "en": "I'm going to set up an alert.",
+         "es": "Voy a configurar una alerta."
+        },
+        {
+         "en": "I should have checked it earlier.",
+         "es": "Debí revisarlo antes."
+        }
+       ],
+       "focusRules": [
+        "past-marker",
+        "perfect-participle"
+       ]
+      },
+      {
+       "id": "b1-resultados-de-seo",
+       "mode": "work",
+       "title": "Resultados de SEO",
+       "objectiveEs": "Presentar datos y explicar qué significan.",
+       "role": "a marketing director",
+       "scenario": "You receive a monthly report and want to understand the numbers.",
+       "opening": "I've read your report. Visits went up, but sales didn't. Can you explain that?",
+       "questions": [
+        "Which pages improved the most?",
+        "Why didn't sales grow?",
+        "What are people searching for?",
+        "What are our competitors doing better?",
+        "What do you recommend for next month?",
+        "How much of this comes from ads?",
+        "When should we expect to see a change?"
+       ],
+       "phrases": [
+        {
+         "en": "Visits went up by twenty percent.",
+         "es": "Las visitas subieron veinte por ciento."
+        },
+        {
+         "en": "People leave before they buy.",
+         "es": "La gente se va antes de comprar."
+        },
+        {
+         "en": "The information isn't clear enough.",
+         "es": "La información no es suficientemente clara."
+        },
+        {
+         "en": "I recommend improving the product pages.",
+         "es": "Recomiendo mejorar las páginas de producto."
+        },
+        {
+         "en": "We should compare it with last year.",
+         "es": "Deberíamos compararlo con el año pasado."
+        }
+       ],
+       "focusRules": [
+        "explain-me",
+        "uncountable-plural"
+       ]
+      },
+      {
+       "id": "b1-presentar-una-propuesta",
+       "mode": "business",
+       "title": "Presentar una propuesta",
+       "objectiveEs": "Explicar valor, precio y alcance.",
+       "role": "a business owner comparing three offers",
+       "scenario": "You liked the proposal, but another company is cheaper.",
+       "opening": "Your proposal looks good, but I have a cheaper offer. Why should I choose you?",
+       "questions": [
+        "What is included in the price?",
+        "What isn't included?",
+        "How do you handle delays?",
+        "Can you lower the price?",
+        "Can I talk to one of your clients?",
+        "How would we work together day to day?",
+        "What happens after the project ends?"
+       ],
+       "phrases": [
+        {
+         "en": "The price includes support.",
+         "es": "El precio incluye soporte."
+        },
+        {
+         "en": "We've been doing this since 2018.",
+         "es": "Hacemos esto desde 2018."
+        },
+        {
+         "en": "We could remove one feature.",
+         "es": "Podríamos quitar una función."
+        },
+        {
+         "en": "You'll always talk to the same person.",
+         "es": "Siempre hablará con la misma persona."
+        },
+        {
+         "en": "I'd rather be honest about the cost.",
+         "es": "Prefiero ser honesto con el costo."
+        }
+       ],
+       "focusRules": [
+        "short-comparative",
+        "since-present"
+       ]
+      },
+      {
+       "id": "b1-cobrar-una-factura-atrasada",
+       "mode": "business",
+       "title": "Cobrar una factura atrasada",
+       "objectiveEs": "Ser firme y amable al pedir un pago.",
+       "role": "a client who has not paid",
+       "scenario": "You have an unpaid invoice and you feel a little embarrassed about it.",
+       "opening": "Hi. I think I know why you're calling. Is it about the invoice?",
+       "questions": [
+        "How much do I owe you?",
+        "Can I pay half now?",
+        "Can you give me two more weeks?",
+        "Will you stop the work if I don't pay?",
+        "Can you send the invoice again?",
+        "How can we avoid this in the future?",
+        "What would be a fair solution for both of us?"
+       ],
+       "phrases": [
+        {
+         "en": "The invoice was due last month.",
+         "es": "La factura venció el mes pasado."
+        },
+        {
+         "en": "When can you make the payment?",
+         "es": "¿Cuándo puede hacer el pago?"
+        },
+        {
+         "en": "We can split it into two payments.",
+         "es": "Lo podemos dividir en dos pagos."
+        },
+        {
+         "en": "I'd like to keep working with you.",
+         "es": "Me gustaría seguir trabajando con usted."
+        },
+        {
+         "en": "I'll send you a reminder.",
+         "es": "Le mando un recordatorio."
+        }
+       ],
+       "focusRules": [
+        "since-duration",
+        "tell-to"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b1-entrevista-completa",
+     "title": "Entrevista completa",
+     "goalsEs": [
+      "Contar logros con ejemplos",
+      "Hacer buenas preguntas"
+     ],
+     "skills": [
+      "speaking",
+      "listening"
+     ],
+     "lessons": [
+      {
+       "id": "b1-cuentame-de-un-reto",
+       "mode": "interview",
+       "title": "Cuéntame de un reto",
+       "objectiveEs": "Contar una situación, lo que hiciste y el resultado.",
+       "role": "a senior interviewer",
+       "scenario": "You want real examples, not general answers.",
+       "opening": "I'd like to hear a real example. Tell me about a difficult project. What happened?",
+       "questions": [
+        "What was your role?",
+        "What was the biggest obstacle?",
+        "What did you decide to do?",
+        "How did your team react?",
+        "What was the result?",
+        "What did you learn?",
+        "What would you do differently today?"
+       ],
+       "phrases": [
+        {
+         "en": "I was responsible for the website.",
+         "es": "Yo era responsable del sitio web."
+        },
+        {
+         "en": "We had only two weeks.",
+         "es": "Teníamos solo dos semanas."
+        },
+        {
+         "en": "I decided to ask for help.",
+         "es": "Decidí pedir ayuda."
+        },
+        {
+         "en": "As a result, sales went up.",
+         "es": "Como resultado, subieron las ventas."
+        },
+        {
+         "en": "I learned to plan ahead.",
+         "es": "Aprendí a planear con anticipación."
+        }
+       ],
+       "focusRules": [
+        "irregular-past",
+        "past-marker"
+       ]
+      },
+      {
+       "id": "b1-sueldo-y-condiciones",
+       "mode": "interview",
+       "title": "Sueldo y condiciones",
+       "objectiveEs": "Hablar de dinero sin incomodarte.",
+       "role": "a human resources manager",
+       "scenario": "You want to make an offer to the candidate.",
+       "opening": "We'd like to make you an offer. What salary are you looking for?",
+       "questions": [
+        "Is that number flexible?",
+        "When could you start?",
+        "Would you work from the office twice a week?",
+        "What benefits are important to you?",
+        "Do you have other offers?",
+        "What questions do you have for us?",
+        "What would make you stay for many years?"
+       ],
+       "phrases": [
+        {
+         "en": "It depends on the benefits.",
+         "es": "Depende de las prestaciones."
+        },
+        {
+         "en": "I'm looking for something around that range.",
+         "es": "Busco algo cerca de ese rango."
+        },
+        {
+         "en": "I could start next month.",
+         "es": "Podría empezar el próximo mes."
+        },
+        {
+         "en": "I'd like some time to think about it.",
+         "es": "Me gustaría tener tiempo para pensarlo."
+        },
+        {
+         "en": "Could you tell me more about the team?",
+         "es": "¿Me podría contar más del equipo?"
+        }
+       ],
+       "focusRules": [
+        "would-like-bare",
+        "depend-of"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b1-vida-y-relaciones",
+     "title": "Vida y relaciones",
+     "goalsEs": [
+      "Opinar y dar razones",
+      "Hablar de planes a futuro"
+     ],
+     "skills": [
+      "speaking",
+      "listening"
+     ],
+     "lessons": [
+      {
+       "id": "b1-planes-a-futuro",
+       "mode": "couple",
+       "title": "Planes a futuro",
+       "objectiveEs": "Hablar de metas y dudas como pareja.",
+       "role": "the person's partner",
+       "scenario": "You are having a quiet dinner and talking about the next few years.",
+       "opening": "I've been thinking about our future. Where do you see us in five years?",
+       "questions": [
+        "Would you like to live in another city?",
+        "What worries you about the future?",
+        "How much should we save every month?",
+        "What would you never give up?",
+        "What do you want us to do this year?",
+        "How do you imagine our home?",
+        "What have we done well as a couple?"
+       ],
+       "phrases": [
+        {
+         "en": "I'd like to buy a house.",
+         "es": "Me gustaría comprar una casa."
+        },
+        {
+         "en": "I wish we could travel more.",
+         "es": "Ojalá pudiéramos viajar más."
+        },
+        {
+         "en": "We should start saving.",
+         "es": "Deberíamos empezar a ahorrar."
+        },
+        {
+         "en": "I want us to be happy.",
+         "es": "Quiero que seamos felices."
+        },
+        {
+         "en": "We've been through a lot together.",
+         "es": "Hemos pasado por mucho juntos."
+        }
+       ],
+       "focusRules": [
+        "want-that",
+        "wish-can"
+       ]
+      },
+      {
+       "id": "b1-un-desacuerdo",
+       "mode": "couple",
+       "title": "Un desacuerdo",
+       "objectiveEs": "Expresar lo que piensas sin pelear.",
+       "role": "the person's partner",
+       "scenario": "You disagree about spending the holidays with family or traveling alone.",
+       "opening": "I know you want to visit your parents, but I'd rather travel. Can we find a solution?",
+       "questions": [
+        "Why is it so important to you?",
+        "What if we do both?",
+        "How would your parents feel?",
+        "What did we do last year?",
+        "What would be a fair decision?",
+        "What are you not telling me?",
+        "How do you usually solve problems like this?"
+       ],
+       "phrases": [
+        {
+         "en": "I see your point, but I don't agree.",
+         "es": "Entiendo tu punto, pero no estoy de acuerdo."
+        },
+        {
+         "en": "What if we split the time?",
+         "es": "¿Y si dividimos el tiempo?"
+        },
+        {
+         "en": "It matters to me because I miss them.",
+         "es": "Me importa porque los extraño."
+        },
+        {
+         "en": "I hadn't thought about that.",
+         "es": "No había pensado en eso."
+        },
+        {
+         "en": "Let's decide together.",
+         "es": "Decidamos juntos."
+        }
+       ],
+       "focusRules": [
+        "be-agree",
+        "think-in"
+       ]
+      },
+      {
+       "id": "b1-dar-tu-opinion",
+       "mode": "daily",
+       "title": "Dar tu opinión",
+       "objectiveEs": "Defender una idea con razones y ejemplos.",
+       "role": "a friend who enjoys a good debate",
+       "scenario": "You are discussing if people should work fewer days a week.",
+       "opening": "I read that some companies work only four days a week. Do you think that's a good idea?",
+       "questions": [
+        "Why do you think so?",
+        "What would the problems be?",
+        "Would it work in your country?",
+        "What would you do with an extra free day?",
+        "Who would benefit the most?",
+        "Has your opinion changed over time?",
+        "What would you say to a boss who disagrees?"
+       ],
+       "phrases": [
+        {
+         "en": "In my opinion, it would work.",
+         "es": "En mi opinión, funcionaría."
+        },
+        {
+         "en": "On the other hand, it could be expensive.",
+         "es": "Por otro lado, podría ser caro."
+        },
+        {
+         "en": "It depends on the kind of work.",
+         "es": "Depende del tipo de trabajo."
+        },
+        {
+         "en": "People need time to rest.",
+         "es": "La gente necesita tiempo para descansar."
+        },
+        {
+         "en": "I used to think differently.",
+         "es": "Antes pensaba diferente."
+        }
+       ],
+       "focusRules": [
+        "people-is",
+        "be-agree",
+        "the-general"
+       ]
+      },
+      {
+       "id": "b1-habitos-y-cambios",
+       "mode": "daily",
+       "title": "Hábitos y cambios",
+       "objectiveEs": "Hablar de lo que has cambiado y lo que te cuesta.",
+       "role": "a friend who is trying to live better",
+       "scenario": "You are both trying to change one habit this month.",
+       "opening": "I've been trying to sleep more. Is there a habit you'd like to change?",
+       "questions": [
+        "How long have you had this habit?",
+        "What have you tried so far?",
+        "What makes it difficult?",
+        "Who could help you?",
+        "What have you stopped doing this year?",
+        "How do you feel when you fail?",
+        "What advice would you give to someone with the same problem?"
+       ],
+       "phrases": [
+        {
+         "en": "I've stopped eating late.",
+         "es": "He dejado de comer tarde."
+        },
+        {
+         "en": "I used to sleep only five hours.",
+         "es": "Antes dormía solo cinco horas."
+        },
+        {
+         "en": "It's hard to be consistent.",
+         "es": "Es difícil ser constante."
+        },
+        {
+         "en": "I'm trying to spend less time on my phone.",
+         "es": "Trato de pasar menos tiempo en el celular."
+        },
+        {
+         "en": "Small changes work better.",
+         "es": "Los cambios pequeños funcionan mejor."
+        }
+       ],
+       "focusRules": [
+        "gerund-verbs",
+        "since-present",
+        "use-to"
+       ]
+      },
+      {
+       "id": "b1-trabajar-por-tu-cuenta",
+       "mode": "work",
+       "title": "Trabajar por tu cuenta",
+       "objectiveEs": "Hablar de libertad, clientes y dinero.",
+       "role": "a person who wants to become a freelancer",
+       "scenario": "You have a stable job but you dream of working for yourself.",
+       "opening": "I'm thinking of leaving my job to work for myself. Would you recommend it?",
+       "questions": [
+        "How do you find clients?",
+        "How do you decide your prices?",
+        "What do you do when there is no work?",
+        "How do you organize your day?",
+        "What do you miss about having a boss?",
+        "What mistakes did you make at the beginning?",
+        "What do you wish you had known earlier?"
+       ],
+       "phrases": [
+        {
+         "en": "You need to save some money first.",
+         "es": "Primero necesitas ahorrar algo de dinero."
+        },
+        {
+         "en": "Most of my clients come from recommendations.",
+         "es": "La mayoría de mis clientes llegan por recomendación."
+        },
+        {
+         "en": "Some months are slower than others.",
+         "es": "Algunos meses son más lentos que otros."
+        },
+        {
+         "en": "I charge per project, not per hour.",
+         "es": "Cobro por proyecto, no por hora."
+        },
+        {
+         "en": "It's worth it if you're patient.",
+         "es": "Vale la pena si eres paciente."
+        }
+       ],
+       "focusRules": [
+        "prefer-to",
+        "do-mistake"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
